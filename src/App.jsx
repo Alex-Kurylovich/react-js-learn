@@ -6,7 +6,7 @@ function App() {
     return (
         <BrowserRouter>
             {/* Navigation */}
-            <nav>
+            <nav style={{marginBottom: '20' + 'px'}}>
                 <Link to="/products">Products</Link> |{" "}
                 <Link to="/tictactoe">TicTacToe</Link>
             </nav>
